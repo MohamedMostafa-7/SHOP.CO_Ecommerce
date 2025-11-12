@@ -1,0 +1,68 @@
+/* ========================================
+   fonts.css - ملف الخطوط المحلية
+======================================== */
+
+/* ===== Integral CF Font ===== */
+@font-face {
+    font-family: 'Integral CF';
+    src: url('../assets/fonts/Integral-CF/IntegralCF-Regular.woff2') format('woff2'),
+        url('../assets/fonts/Integral-CF/IntegralCF-Regular.woff') format('woff');
+    font-weight: 400;
+    font-style: normal;
+    font-display: swap;
+}
+
+@font-face {
+    font-family: 'Integral CF';
+    src: url('../assets/fonts/Integral-CF/IntegralCF-Bold.woff2') format('woff2'),
+        url('../assets/fonts/Integral-CF/IntegralCF-Bold.woff') format('woff');
+    font-weight: 700;
+    font-style: normal;
+    font-display: swap;
+}
+
+@font-face {
+    font-family: 'Integral CF';
+    src: url('../assets/fonts/Integral-CF/IntegralCF-ExtraBold.woff2') format('woff2'),
+        url('../assets/fonts/Integral-CF/IntegralCF-ExtraBold.woff') format('woff');
+    font-weight: 800;
+    font-style: normal;
+    font-display: swap;
+}
+
+/* ===== Satoshi Font ===== */
+@font-face {
+    font-family: 'Satoshi';
+    src: url('../assets/fonts/Satoshi/Satoshi-Regular.woff2') format('woff2'),
+        url('../assets/fonts/Satoshi/Satoshi-Regular.woff') format('woff');
+    font-weight: 400;
+    font-style: normal;
+    font-display: swap;
+}
+
+@font-face {
+    font-family: 'Satoshi';
+    src: url('../assets/fonts/Satoshi/Satoshi-Medium.woff2') format('woff2'),
+        url('../assets/fonts/Satoshi/Satoshi-Medium.woff') format('woff');
+    font-weight: 500;
+    font-style: normal;
+    font-display: swap;
+}
+
+@font-face {
+    font-family: 'Satoshi';
+    src: url('../assets/fonts/Satoshi/Satoshi-Bold.woff2') format('woff2'),
+        url('../assets/fonts/Satoshi/Satoshi-Bold.woff') format('woff');
+    font-weight: 700;
+    font-style: normal;
+    font-display: swap;
+}
+
+@font-face {
+    font-family: 'Satoshi';
+    src: url('../assets/fonts/Satoshi/Satoshi-Black.woff2') format('woff2'),
+        url('../assets/fonts/Satoshi/Satoshi-Black.woff') format('woff');
+    font-weight: 900;
+    font-style: normal;
+    font-display: swap;
+}

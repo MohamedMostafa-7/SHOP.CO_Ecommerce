@@ -1,0 +1,941 @@
+/* Foundation for Mobile First */
+
+/* ===== Hero Section ===== */
+.hero-section {
+    background-color: #F2F0F1;
+    padding-top: 40px;
+    position: relative;
+    overflow: hidden;
+}
+
+.hero-content {
+    display: flex;
+    flex-direction: column;
+    gap: 30px;
+    align-items: center;
+}
+
+/* Hero Text */
+.hero-text {
+    flex: 1;
+    max-width: 600px;
+}
+
+.hero-title {
+    font-family: 'Integral CF', sans-serif;
+    font-size: 36px;
+    font-weight: 700;
+    line-height: 1.1;
+    color: #000000;
+    margin-bottom: 20px;
+}
+
+.hero-description {
+    font-size: 14px;
+    line-height: 1.6;
+    color: #666666;
+    margin-bottom: 30px;
+}
+
+.btn-shop-now {
+    width: 100%;
+    background-color: #000000;
+    color: #FFFFFF;
+    border: none;
+    padding: 16px 54px;
+    border-radius: 62px;
+    font-size: 16px;
+    font-weight: 500;
+    cursor: pointer;
+    transition: all 0.3s ease;
+    margin-bottom: 40px;
+}
+
+.btn-shop-now:hover {
+    background-color: #333333;
+    transform: translateY(-2px);
+    box-shadow: 0 10px 25px rgba(0, 0, 0, 0.2);
+}
+
+/* Hero Stats */
+.hero-stats {
+    display: flex;
+    gap: 20px;
+    align-items: center;
+    justify-content: center;
+    flex-wrap: wrap;
+}
+
+.stat-number {
+    font-size: 32px;
+    font-weight: 700;
+    color: #000000;
+    margin: 0;
+}
+
+.stat-label {
+    font-size: 14px;
+    color: #666666;
+    margin: 0;
+}
+
+.stat-divider {
+    width: 3px;
+    height: 70px;
+    background-color: #E5E5E5;
+}
+
+.stat-divider-2 {
+    display: none;
+    width: 3px;
+    height: 70px;
+    background-color: #E5E5E5;
+}
+
+
+/* Hero Image */
+.hero-image {
+    position: relative;
+    flex: 1;
+    width: 100%;
+    max-width: 500px;
+    margin: 0 auto;
+}
+
+.model-img {
+    width: 100%;
+    height: 100%;
+    display: block;
+}
+
+/* Decorative Stars */
+.star-big {
+    position: absolute;
+    top: 10%;
+    right: 5%;
+    width: 80px;
+    height: 80px;
+    animation: rotate 20s linear infinite;
+}
+
+.star-small {
+    position: absolute;
+    top: 50%;
+    left: 0;
+    width: 44px;
+    height: 44px;
+    animation: rotate 15s linear infinite reverse;
+}
+
+@keyframes rotate {
+    from {
+        transform: rotate(0deg);
+    }
+
+    to {
+        transform: rotate(360deg);
+    }
+}
+
+/* ===== Brands Section ===== */
+.brands-section {
+    background-color: #000000;
+    padding: 30px 0;
+}
+
+.brands-wrapper {
+    display: flex;
+    justify-content: space-between;
+    align-items: center;
+    gap: 20px;
+    flex-wrap: wrap;
+}
+
+.brand-logo {
+    flex: 1;
+    min-width: 100px;
+    text-align: center;
+}
+
+.brand-logo img {
+    max-width: 120px;
+    height: auto;
+    filter: brightness(0) invert(1);
+    opacity: 0.8;
+    transition: opacity 0.3s ease;
+}
+
+.brand-logo img:hover {
+    opacity: 1;
+}
+
+/* ===== Products Sections (New Arrivals & Top Selling) ===== */
+.new-arrivals,
+.top-selling {
+    padding: 50px 0;
+    background-color: #FFFFFF;
+}
+
+.section-title {
+    font-family: var(--font-heading);
+    font-size: 32px;
+    font-weight: var(--font-bold);
+    text-align: center;
+    text-transform: uppercase;
+    margin-bottom: 40px;
+    letter-spacing: 1px;
+}
+
+/* Products Grid */
+.products-grid {
+    display: grid;
+    grid-template-columns: 1fr;
+    gap: 30px;
+    margin-bottom: 40px;
+}
+
+/* Product Card */
+.product-card {
+    background-color: #FFFFFF;
+    border-radius: 20px;
+    overflow: hidden;
+    transition: all 0.3s ease;
+}
+
+.product-image {
+    width: 100%;
+    aspect-ratio: 1 / 1;
+    background-color: #F0EEED;
+    border-radius: 20px;
+    overflow: hidden;
+    margin-bottom: 16px;
+}
+
+.product-image img {
+    width: 100%;
+    height: 100%;
+    object-fit: cover;
+    transition: transform 0.3s ease;
+}
+
+.product-card:hover .product-image img {
+    transform: scale(1.05);
+}
+
+/* Product Info */
+.product-info {
+    padding: 0;
+}
+
+.product-title {
+    font-family: var(--font-primary);
+    font-size: 16px;
+    font-weight: var(--font-bold);
+    color: #000000;
+    margin-bottom: 8px;
+    line-height: 1.3;
+}
+
+/* Product Rating */
+.product-rating {
+    display: flex;
+    align-items: center;
+    gap: 8px;
+    margin-bottom: 8px;
+}
+
+.stars {
+    display: flex;
+    gap: 4px;
+}
+
+.stars i {
+    font-size: 14px;
+    color: #FFC633;
+}
+
+.rating-text {
+    font-family: var(--font-primary);
+    font-size: 12px;
+    font-weight: var(--font-regular);
+    color: #000000;
+}
+
+/* Product Price */
+.product-price {
+    display: flex;
+    align-items: center;
+    gap: 10px;
+    flex-wrap: wrap;
+}
+
+.price-current {
+    font-family: var(--font-primary);
+    font-size: 20px;
+    font-weight: var(--font-bold);
+    color: #000000;
+}
+
+.price-old {
+    font-family: var(--font-primary);
+    font-size: 20px;
+    font-weight: var(--font-bold);
+    color: #00000066;
+    text-decoration: line-through;
+}
+
+.discount-badge {
+    background-color: #FF33331A;
+    color: #FF3333;
+    font-family: var(--font-primary);
+    font-size: 10px;
+    font-weight: var(--font-medium);
+    padding: 6px 14px;
+    border-radius: 62px;
+}
+
+/* View All Button */
+.btn-view-all {
+    width: fit-content;
+    display: block;
+    margin: 0 auto;
+    background-color: transparent;
+    color: #000000;
+    border: 1px solid #0000001A;
+    padding: 16px 54px;
+    border-radius: 62px;
+    font-family: var(--font-primary);
+    font-size: 14px;
+    font-weight: var(--font-medium);
+    cursor: pointer;
+    transition: all 0.3s ease;
+}
+
+.btn-view-all:hover {
+    background-color: #000000;
+    color: #FFFFFF;
+    border-color: #000000;
+}
+
+/* Section Divider */
+.section-divider {
+    height: 1px;
+    background-color: #0000001A;
+    margin: 0 auto;
+    max-width: 90%;
+}
+
+/* ===== Browse by Dress Style Section ===== */
+.dress-style-section {
+    padding: 50px 24px 27px;
+    background-color: #F0F0F0;
+    border-radius: 20px;
+    -webkit-border-radius: 20px;
+    -moz-border-radius: 20px;
+    -ms-border-radius: 20px;
+    -o-border-radius: 20px;
+}
+
+.section-title {
+    font-family: 'Integral CF', sans-serif;
+    font-size: 32px;
+    font-weight: 700;
+    text-align: center;
+    text-transform: uppercase;
+    margin-bottom: 50px;
+    color: #000000;
+}
+
+/* Grid Layout */
+.dress-style-grid {
+    display: grid;
+    grid-template-columns: 1fr;
+    gap: 20px;
+}
+
+/* Card Styles */
+.dress-card {
+    position: relative;
+    border-radius: 20px;
+    background-color: #FFFFFF;
+    overflow: hidden;
+    padding: 25px;
+    height: 280px;
+    transition: transform 0.3s ease, box-shadow 0.3s ease;
+    cursor: pointer;
+}
+
+.dress-card:hover {
+    transform: translateY(-5px);
+    box-shadow: 0 10px 30px rgba(0, 0, 0, 0.1);
+}
+
+.dress-title {
+    font-family: 'Satoshi', sans-serif;
+    font-size: 28px;
+    font-weight: 700;
+    color: #000000;
+    margin: 0;
+    position: relative;
+    z-index: 2;
+}
+
+.dress-image {
+    position: absolute;
+    top: 0;
+    right: 0;
+    width: 70%;
+    height: 100%;
+    display: flex;
+    align-items: flex-end;
+    justify-content: flex-end;
+}
+
+.dress-image img {
+    width: 100%;
+    height: 100%;
+    object-fit: cover;
+    object-position: right top;
+}
+
+/* Specific Card Heights for Desktop */
+.casual-card,
+.formal-card {
+    height: 200px;
+}
+
+.party-card,
+.gym-card {
+    height: 200px;
+}
+
+
+/* ===== Our Happy Customers Section ===== */
+.testimonials-section {
+    padding: 60px 0;
+    background-color: rgb(255, 255, 255);
+}
+
+/* Header */
+.testimonials-header {
+    display: flex;
+    justify-content: space-between;
+    align-items: center;
+    margin-bottom: 40px;
+}
+
+.section-title {
+    font-family: 'Integral CF', sans-serif;
+    font-size: 32px;
+    font-weight: 700;
+    text-transform: uppercase;
+    color: #000000;
+    margin: 0;
+}
+
+/* Navigation Buttons */
+.testimonials-navigation {
+    display: flex;
+    gap: 10px;
+}
+
+.nav-btn {
+    width: 46px;
+    height: 46px;
+    border: 1px solid #E5E5E5;
+    background-color: #FFFFFF;
+    border-radius: 50%;
+    display: flex;
+    align-items: center;
+    justify-content: center;
+    cursor: pointer;
+    transition: all 0.3s ease;
+}
+
+.nav-btn:hover {
+    background-color: #000000;
+    border-color: #000000;
+    color: #FFFFFF;
+}
+
+.nav-btn i {
+    font-size: 18px;
+}
+
+/* Slider */
+.testimonials-slider {
+    overflow: hidden;
+    position: relative;
+}
+
+.testimonials-track {
+    display: flex;
+    gap: 20px;
+    transition: transform 0.5s ease;
+}
+
+/* Testimonial Card */
+.testimonial-card {
+    min-width: 100%;
+    background-color: #FFFFFF;
+    border: 1px solid #E5E5E5;
+    border-radius: 20px;
+    padding: 28px;
+    box-shadow: 0 2px 10px rgba(0, 0, 0, 0.05);
+    transition: all 0.3s ease;
+}
+
+.testimonial-card:hover {
+    box-shadow: 0 5px 20px rgba(0, 0, 0, 0.1);
+    transform: translateY(-5px);
+}
+
+/* Stars */
+.stars {
+    display: flex;
+    gap: 5px;
+    margin-bottom: 15px;
+}
+
+.stars i {
+    color: #FFC700;
+    font-size: 18px;
+}
+
+/* Customer Info */
+.customer-info {
+    display: flex;
+    align-items: center;
+    gap: 8px;
+    margin-bottom: 12px;
+}
+
+.customer-name {
+    font-family: 'Satoshi', sans-serif;
+    font-size: 20px;
+    font-weight: 700;
+    color: #000000;
+    margin: 0;
+}
+
+.verified-icon {
+    color: #01AB31;
+    font-size: 20px;
+}
+
+/* Testimonial Text */
+.testimonial-text {
+    font-family: 'Satoshi', sans-serif;
+    font-size: 16px;
+    line-height: 1.6;
+    color: #666666;
+    margin: 0;
+}
+
+
+
+
+/* ===== Responsive ===== */
+/* Responsive adjustments */
+
+/* Large Mobile */
+@media (min-width: 576px) {
+
+    /* ===== Products Sections (New Arrivals & Top Selling) ===== */
+    .products-grid {
+        grid-template-columns: repeat(2, 1fr);
+        gap: 20px;
+    }
+
+    .section-title {
+        font-size: 36px;
+    }
+
+    .product-title {
+        font-size: 18px;
+    }
+
+    .price-current,
+    .price-old {
+        font-size: 22px;
+    }
+
+    .discount-badge {
+        font-size: 12px;
+    }
+}
+
+/* ===== Tablet - 768px ===== */
+@media (min-width: 768px) {
+
+
+    /* Main Sections */
+
+    /* ===== Hero Section ===== */
+    .hero-section {
+        padding: 60px 0 80px;
+    }
+
+    .hero-content {
+        flex-direction: column;
+        gap: 40px;
+        align-items: center;
+    }
+
+    .hero-title {
+        font-size: 48px;
+    }
+
+    .hero-description {
+        font-size: 16px;
+    }
+
+
+
+    .stat-number {
+        font-size: 36px;
+    }
+
+    .stat-divider-2 {
+        display: block;
+    }
+
+    .stat-label {
+        font-size: 15px;
+    }
+
+    .star-big {
+        width: 104px;
+        height: 104px;
+    }
+
+    .star-small {
+        width: 56px;
+        height: 56px;
+    }
+
+    .brands-wrapper {
+        justify-content: space-evenly;
+        gap: 30px;
+    }
+
+    .brand-logo img {
+        max-width: 150px;
+    }
+
+    /* ===== Products Sections (New Arrivals & Top Selling) ===== */
+    .new-arrivals,
+    .top-selling {
+        padding: 60px 0;
+    }
+
+    .section-title {
+        font-size: 40px;
+        margin-bottom: 50px;
+    }
+
+    .products-grid {
+        grid-template-columns: repeat(3, 1fr);
+        gap: 25px;
+    }
+
+    .product-title {
+        font-size: 19px;
+    }
+
+    .stars i {
+        font-size: 15px;
+    }
+
+    .rating-text {
+        font-size: 13px;
+    }
+
+    .price-current,
+    .price-old {
+        font-size: 23px;
+    }
+
+    .btn-view-all {
+        font-size: 15px;
+    }
+
+    /* ===== Browse by Dress Style Section ===== */
+    .section-title {
+        font-size: 40px;
+        margin-bottom: 60px;
+    }
+
+    .dress-style-grid {
+        grid-template-columns: repeat(2, 1fr);
+        gap: 20px;
+    }
+
+    .dress-card {
+        height: 300px;
+    }
+
+    .dress-title {
+        font-size: 32px;
+    }
+
+    /* ===== Our Happy Customers Section ===== */
+    .testimonials-section {
+        padding: 80px 0;
+    }
+
+    .section-title {
+        font-size: 40px;
+    }
+
+    .testimonials-track {
+        gap: 20px;
+    }
+
+    .testimonial-card {
+        min-width: calc(50% - 10px);
+        padding: 32px;
+    }
+
+    .customer-name {
+        font-size: 22px;
+    }
+
+    .testimonial-text {
+        font-size: 16px;
+    }
+}
+
+/* Small Laptop */
+@media (min-width: 1024px) {
+
+    /* Main Sections */
+
+    /* ===== Hero Section ===== */
+    .hero-section {
+        padding:  0px 0px 0px;
+    }
+
+    .hero-title {
+        font-size: 64px;
+    }
+
+    .hero-content {
+        display: flex;
+        flex-direction: row;
+    }
+
+    .hero-text {
+        padding: 80px 0px;
+    }
+
+    .hero-description {
+        font-size: 1rem;
+        max-width: 500px;
+    }
+
+    .btn-shop-now {
+        width: 210px;
+        background-color: #000000;
+        color: #FFFFFF;
+        border: none;
+        padding: 12px 0px;
+        border-radius: 62px;
+        font-size: 1rem;
+        font-weight: 500;
+        cursor: pointer;
+        margin-bottom: 40px;
+        transition: all 0.3s ease;
+        -webkit-transition: all 0.3s ease;
+        -moz-transition: all 0.3s ease;
+        -ms-transition: all 0.3s ease;
+        -o-transition: all 0.3s ease;
+}
+
+    .hero-numbers {
+        display: flex;
+        justify-content: flex-start;
+    }
+
+    .hero-stats {
+        display: flex;
+        gap: 20px;
+        align-items: center;
+        justify-content: center;
+        flex-wrap: nowrap;
+    }
+
+    .stat-number {
+        font-size: 40px;
+        font-weight: 700;
+    }
+
+    .stat-label {
+        font-size: 16px;
+    }
+
+    .stat-divider-2 {
+        display: flex;
+    }
+
+    .hero-stats {
+        gap: 30px;
+    }
+
+    .brand-logo img {
+        max-width: 180px;
+    }
+
+
+    /* ===== Products Sections (New Arrivals & Top Selling) ===== */
+    .new-arrivals,
+    .top-selling {
+        padding: 70px 0;
+    }
+
+    .section-title {
+        font-size: 48px;
+        margin-bottom: 55px;
+    }
+
+    .products-grid {
+        grid-template-columns: repeat(4, 1fr);
+        gap: 20px;
+    }
+
+    .product-title {
+        font-size: 20px;
+    }
+
+    .stars i {
+        font-size: 16px;
+    }
+
+    .rating-text {
+        font-size: 14px;
+    }
+
+    .price-current,
+    .price-old {
+        font-size: 24px;
+    }
+
+    .btn-view-all {
+        font-size: 16px;
+        padding: 16px 54px;
+    }
+
+
+    /* ===== Browse by Dress Style Section ===== */
+    .dress-style-section {
+        padding: 80px 60px 60px;
+    }
+
+    .section-title {
+        font-size: 48px;
+    }
+
+    .dress-style-grid {
+        grid-template-columns: repeat(3, 1fr);
+        grid-template-rows: repeat(2, 1fr);
+        gap: 20px;
+    }
+
+    /* Casual spans 2 columns */
+    .casual-card {
+        grid-column: span 1;
+        height: 320px;
+    }
+
+    /* Formal spans 2 columns */
+    .formal-card {
+        grid-column: span 2;
+        height: 320px;
+    }
+
+    /* Party spans 2 columns */
+    .party-card {
+        grid-column: span 2;
+        height: 320px;
+    }
+
+    /* Gym spans 1 column */
+    .gym-card {
+        grid-column: span 1;
+        height: 320px;
+    }
+
+    .dress-title {
+        font-size: 36px;
+    }
+
+    /* ===== Our Happy Customers Section ===== */
+    .section-title {
+        font-size: 48px;
+    }
+
+    .testimonials-track {
+        gap: 20px;
+    }
+
+    .testimonial-card {
+        min-width: calc(33.333% - 14px);
+    }
+
+}
+
+/* Large Desktop */
+@media (min-width: 1200px) {
+
+    .hero-image {
+        max-width: 600px;
+    }
+
+    .brands-wrapper {
+        gap: 40px;
+    }
+
+    .brand-logo img {
+        max-width: 200px;
+    }
+
+    /* ===== Browse by Dress Style Section ===== */
+
+    .section-title {
+        font-size: 56px;
+        margin-bottom: 70px;
+    }
+
+    .dress-style-grid {
+        gap: 25px;
+    }
+
+    .casual-card {
+        height: 340px;
+    }
+
+    .formal-card {
+        height: 340px;
+    }
+
+    .party-card {
+        height: 340px;
+    }
+
+    .gym-card {
+        height: 340px;
+    }
+
+    /* ===== Our Happy Customers Section ===== */
+    .testimonials-section {
+        padding: 100px 0;
+    }
+
+    .section-title {
+        font-size: 56px;
+    }
+
+    .testimonial-card {
+        padding: 36px;
+    }
+}

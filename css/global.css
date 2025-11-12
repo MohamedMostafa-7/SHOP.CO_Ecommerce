@@ -1,0 +1,1029 @@
+/* ========================================
+    style.css - الأنماط الرئيسية
+======================================== */
+
+/* استيراد ملف الخطوط */
+@import url('fonts.css');
+
+/* ===== CSS Variables ===== */
+:root {
+    /* Fonts */
+    --font-heading: 'Integral CF', sans-serif;
+    --font-primary: 'Satoshi', sans-serif;
+
+    /* Font Weights */
+    --font-regular: 400;
+    --font-medium: 500;
+    --font-bold: 700;
+    --font-black: 900;
+
+    /* Font Sizes */
+    --font-size-xsmall: 12px;
+    --font-size-small: 14px;
+    --font-size-base: 16px;
+    --font-size-medium: 17px;
+    --font-size-large: 18px;
+
+    --font-size-h1: 40px;
+    --font-size-h2: 32px;
+    --font-size-h3: 24px;
+}
+
+/* ===== Global Styles ===== */
+
+/* ===== Typography ===== */
+h1,
+h2,
+h3,
+h4,
+h5,
+h6 {
+    font-family: var(--font-heading);
+    font-weight: var(--font-bold);
+    line-height: 1.2;
+}
+
+h1 {
+    font-size: var(--font-size-h1);
+}
+
+h2 {
+    font-size: var(--font-size-h2);
+    font-weight: var(--font-bold);
+}
+
+h3 {
+    font-size: var(--font-size-h3);
+}
+
+p {
+    font-family: var(--font-primary);
+    font-weight: var(--font-regular);
+}
+
+a {
+    text-decoration: none;
+    color: #000000;
+}
+
+/* ===== Utility Classes ===== */
+.font-heading {
+    font-family: var(--font-heading);
+}
+
+.font-body {
+    font-family: var(--font-primary);
+}
+
+.font-medium {
+    font-weight: var(--font-medium);
+}
+
+.font-bold {
+    font-weight: var(--font-bold);
+}
+
+.font-black {
+    font-weight: var(--font-black);
+}
+
+
+/* Custom CSS for Mobile-First Approach */
+html {
+    box-sizing: border-box;
+    scroll-behavior: smooth;
+}
+
+*,
+*::before,
+*::after {
+    box-sizing: inherit;
+    margin: 0;
+    padding: 0;
+    outline: none;
+}
+
+body {
+    min-height: 100vh;
+    font-family: var(--font-primary);
+    font-size: var(--font-size-base);
+    font-weight: var(--font-regular);
+    line-height: 1.6;
+    color: #000000;
+    background-color: #fff;
+    line-height: 1.6;
+    -webkit-font-smoothing: antialiased;
+    text-rendering: optimizeSpeed;
+    overflow-x: hidden;
+}
+
+ul {
+    list-style-type: none;
+}
+
+a {
+    text-decoration: none;
+}
+
+/* Components Header and Navbar */
+
+.wrapper-container {
+    max-width: 1440px;
+    margin-inline: auto;
+    padding-inline: clamp(16px, 5vw, 100px);
+}
+
+/* Top Bar / Announcement Bar */
+.top-bar {
+    background-color: #000000;
+    color: #FFFFFF;
+    padding: 5px 0;
+    text-align: center;
+    position: relative;
+    font-size: 14px;
+}
+
+.Announcement_Bar {
+    display: inline-flex;
+    align-items: center;
+    justify-content: space-between;
+    gap: 12px;
+    height: fit-content;
+    width: 100%;
+}
+
+.top-bar-text {
+    margin: 0;
+    display: inline-block;
+    font-size: 11px;
+    width: 100%;
+}
+
+.top-bar-link {
+    color: #FFFFFF;
+    text-decoration: underline;
+    font-weight: 600;
+}
+
+.top-bar-close {
+    background: transparent;
+    border: none;
+    color: #FFFFFF;
+    font-size: 20px;
+    cursor: pointer;
+}
+
+.top-bar-close+svg {
+    width: 12px;
+    height: 12px;
+}
+
+.top-bar-close:hover {
+    opacity: 0.7;
+}
+
+
+
+/* ===== Main Header ===== */
+.main-header {
+    background-color: #FFFFFF;
+    position: sticky;
+    padding: 10px 0px;
+    top: 0;
+    z-index: 100;
+}
+
+.main-navigation {
+    height: fit-content;
+    display: flex;
+    align-items: center;
+    justify-content: space-between;
+    gap: 20px;
+}
+
+/* ===== زرار التوجل (للموبايل والتابلت) ===== */
+.navbar-toggle {
+    height: fit-content;
+    display: flex;
+    flex-direction: column;
+    background: transparent;
+    border: none;
+    cursor: pointer;
+    position: relative;
+}
+
+.bar {
+    width: 20px;
+    height: 2.4px;
+    background-color: #000000;
+    margin: 2px 0;
+    transition: all 0.3s ease;
+    border-radius: 2px;
+}
+
+/* عند فتح القائمة، الخطوط تتحول لـ X */
+.navbar-toggle.active .bar:nth-child(1) {
+    transform: rotate(-45deg) translate(-7px, 7px);
+    -webkit-transform: rotate(-45deg) translate(-7px, 7px);
+    -moz-transform: rotate(-45deg) translate(-7px, 7px);
+    -ms-transform: rotate(-45deg) translate(-7px, 7px);
+    -o-transform: rotate(-45deg) translate(-7px, 7px);
+}
+
+.navbar-toggle.active .bar:nth-child(2) {
+    opacity: 0;
+}
+
+.navbar-toggle.active .bar:nth-child(3) {
+    transform: rotate(45deg) translate(-2px, -2px);
+    -webkit-transform: rotate(45deg) translate(-2px, -2px);
+    -moz-transform: rotate(45deg) translate(-2px, -2px);
+    -ms-transform: rotate(45deg) translate(-2px, -2px);
+    -o-transform: rotate(45deg) translate(-2px, -2px);
+}
+
+/* ===== اللوجو ===== */
+.nav-brand {
+    height: fit-content;
+    font-size: 20px;
+    font-weight: bold;
+    color: #000000;
+    text-transform: uppercase;
+    letter-spacing: 1px;
+    flex: 1;
+    text-align: center;
+    margin: 0;
+}
+
+/* ===== Main Menu (Mobile) ===== */
+.nav-menu {
+    position: absolute;
+    left: -100%;
+    top: 58.80px;
+    width: 100%;
+    height: 60vh;
+    margin: 0;
+    padding: 0;
+    background-color: #FFFFFF;
+    display: flex;
+    flex-direction: column;
+    gap: 0;
+    z-index: 101;
+    list-style: none;
+    box-shadow: 0 10px 27px rgba(0, 0, 0, 0.05);
+    transition: left 0.6s ease;
+    overflow-y: auto;
+    -webkit-transition: left 0.6s ease;
+    -moz-transition: left 0.6s ease;
+    -ms-transition: left 0.6s ease;
+    -o-transition: left 0.6s ease;
+}
+
+.nav-menu.active {
+    left: 0;
+}
+
+.nav-item {
+    border-bottom: 1px solid #E5E5E5;
+    width: 100%;
+    display: inline-block;
+    position: relative;
+}
+
+.nav-item:last-child {
+    border-bottom: none;
+}
+
+.nav-link {
+    padding: 15px 20px;
+    text-decoration: none;
+    color: #000000;
+    font-size: 12px;
+    font-weight: 400;
+    transition: all 0.3s ease;
+    display: flex;
+    align-items: center;
+    justify-content: space-between;
+    gap: 5px;
+}
+
+.nav-link:hover {
+    color: #F5F5F5;
+    background-color: #000000;
+}
+
+.nav-link i {
+    font-size: 12px;
+    transition: transform 0.3s ease;
+}
+
+/* ===== Dropdown Menu (Mobile) ===== */
+.dropdown-menu {
+    position: absolute;
+    display: inline-block;
+    list-style: none;
+    margin: 0;
+    padding: 0;
+    background: #f9f9f9;
+    width: 100%;
+    max-height: 0;
+    overflow: hidden;
+    transition: max-height 0.4s ease, all 0.3s ease;
+    -webkit-transition: max-height 0.4s ease, all 0.3s ease;
+    -moz-transition: max-height 0.4s ease, all 0.3s ease;
+    -ms-transition: max-height 0.4s ease, all 0.3s ease;
+    -o-transition: max-height 0.4s ease, all 0.3s ease;
+}
+
+/* ✅ Hover على الموبايل لا يشتغل - يبقى click بس */
+/* للموبايل هنسيب الـ JavaScript كما هو */
+
+.dropdown-link {
+    display: block;
+    padding: 12px 20px 12px 40px;
+    color: #333;
+    text-decoration: none;
+    font-size: 13px;
+    transition: all 0.3s ease;
+}
+
+.dropdown-link:hover {
+    background-color: #eee;
+    padding-left: 44px;
+}
+
+/* ===== Search Styling - Mobile First ===== */
+
+/* ----- Mobile (Default) ----- */
+
+/* Search Bar Desktop - مخفي على الموبايل */
+.search-bar {
+    display: none;
+}
+
+/* Search Modal للموبايل */
+
+#searchOverlay .modal-dialog {
+    position: fixed;
+    top: 0;
+    left: 0;
+    right: 0;
+    width: 100%;
+    margin: 0;
+    transform: none;
+}
+
+.search-modal-content {
+    border-radius: 0 0 20px 20px;
+    background: #FFFFFF;
+    box-shadow: 0 8px 16px rgba(0, 0, 0, 0.1);
+    border: none;
+
+}
+
+/* Animation للظهور من فوق */
+#searchOverlay.modal.fade .modal-dialog {
+    transform: translateY(-100%);
+}
+
+#searchOverlay.modal.show .modal-dialog {
+    transform: translateY(0);
+    transition: transform 0.3s ease-out;
+}
+
+/* إخفاء الـ backdrop */
+#searchOverlay~.modal-backdrop {
+    display: none;
+
+}
+
+/* Search Input Styling للموبايل */
+.search-modal-wrapper .search-input {
+    border: none;
+    outline: none;
+    font-size: 16px;
+    color: #000;
+    background: transparent;
+    padding: 0;
+}
+
+.search-modal-wrapper .search-input::placeholder {
+    color: #999;
+}
+
+/* Search Icon */
+.search-modal-wrapper .search-icon {
+    color: #666;
+    font-size: 20px;
+}
+
+/* Close Button */
+.search-modal-wrapper .btn-close {
+    padding: 0;
+    margin: 0;
+    opacity: 0.5;
+}
+
+.search-modal-wrapper .btn-close:hover {
+    opacity: 1;
+}
+
+/* ===== Icons ===== */
+.nav-icons {
+    display: flex;
+    gap: 2px;
+    align-items: center;
+}
+
+
+.icon-btn {
+    background: transparent;
+    border: none;
+    font-size: 18px;
+    cursor: pointer;
+    color: #000000;
+    padding: 5px;
+    transition: color 0.3s ease;
+}
+
+.icon-btn:hover {
+    color: #666666;
+}
+
+.icon-btn.search-icon {
+    display: block;
+}
+
+/* Search icon for mobile */
+.search-icon-mobile {
+    display: block;
+}
+
+
+
+/* ===== Newsletter Section ===== */
+.newsletter-section {
+    padding: 40px 0;
+    margin: 60px 0 0;
+}
+
+.newsletter-container {
+    background-color: #000000;
+    border-radius: 20px;
+    padding: 32px 24px;
+    display: flex;
+    flex-direction: column;
+    gap: 32px;
+    align-items: center;
+}
+
+.newsletter-title {
+    font-family: var(--font-heading);
+    font-size: 32px;
+    font-weight: var(--font-bold);
+    color: #FFFFFF;
+    text-align: center;
+    line-height: 1.2;
+    letter-spacing: 0.5px;
+}
+
+.newsletter-form {
+    width: 100%;
+    display: flex;
+    flex-direction: column;
+    gap: 14px;
+}
+
+.input-wrapper {
+    position: relative;
+    width: 100%;
+}
+
+.input-icon {
+    position: absolute;
+    left: 16px;
+    top: 50%;
+    transform: translateY(-50%);
+    color: #00000066;
+    font-size: 20px;
+}
+
+.newsletter-input {
+    width: 100%;
+    padding: 12px 16px 12px 48px;
+    background-color: #FFFFFF;
+    border: none;
+    border-radius: 62px;
+    font-family: var(--font-primary);
+    font-size: 14px;
+    font-weight: var(--font-regular);
+    color: #000000;
+    outline: none;
+    transition: all 0.3s ease;
+}
+
+.newsletter-input::placeholder {
+    color: #00000066;
+}
+
+.newsletter-input:focus {
+    box-shadow: 0 0 0 3px rgba(255, 255, 255, 0.3);
+}
+
+.btn-subscribe {
+    width: 100%;
+    background-color: #FFFFFF;
+    color: #000000;
+    border: none;
+    padding: 12px 16px;
+    border-radius: 62px;
+    font-family: var(--font-primary);
+    font-size: 14px;
+    font-weight: var(--font-medium);
+    cursor: pointer;
+    transition: all 0.3s ease;
+}
+
+.btn-subscribe:hover {
+    background-color: #F0F0F0;
+    transform: translateY(-2px);
+}
+
+/* ===== Main Footer ===== */
+.main-footer {
+    background-color: #F0F0F0;
+    padding: 50px 0 30px;
+}
+
+.footer-content {
+    display: grid;
+    grid-template-columns: 1fr 1fr;
+    gap: 32px;
+    margin-bottom: 40px;
+}
+
+/* Footer Brand Column */
+.footer-brand {
+    grid-column: span 2;
+    max-width: 100%;
+}
+
+.footer-logo {
+    font-family: var(--font-heading);
+    font-size: 28px;
+    font-weight: var(--font-bold);
+    color: #000000;
+    text-transform: uppercase;
+    letter-spacing: 1px;
+    margin-bottom: 20px;
+}
+
+.footer-description {
+    font-family: var(--font-primary);
+    font-size: 14px;
+    font-weight: var(--font-regular);
+    color: #00000099;
+    line-height: 1.6;
+    margin-bottom: 28px;
+}
+
+/* Social Links */
+.social-links {
+    display: flex;
+    gap: 12px;
+}
+
+.social-link {
+    width: 36px;
+    height: 36px;
+    background-color: #FFFFFF;
+    border: 1px solid #0000001A;
+    border-radius: 50%;
+    display: flex;
+    align-items: center;
+    justify-content: center;
+    color: #000000;
+    font-size: 16px;
+    transition: all 0.3s ease;
+    text-decoration: none;
+}
+
+.social-link:hover {
+    background-color: #000000;
+    color: #FFFFFF;
+    border-color: #000000;
+    transform: translateY(-3px);
+}
+
+/* Footer Columns */
+.footer-column-title {
+    font-family: var(--font-primary);
+    font-size: 14px;
+    font-weight: var(--font-medium);
+    color: #000000;
+    text-transform: uppercase;
+    letter-spacing: 2px;
+    margin-bottom: 20px;
+}
+
+.footer-links {
+    list-style: none;
+    padding: 0;
+    margin: 0;
+    display: flex;
+    flex-direction: column;
+    gap: 12px;
+}
+
+.footer-link {
+    font-family: var(--font-primary);
+    font-size: 14px;
+    font-weight: var(--font-regular);
+    color: #00000099;
+    text-decoration: none;
+    transition: all 0.3s ease;
+    display: inline-block;
+}
+
+.footer-link:hover {
+    color: #000000;
+    padding-left: 5px;
+}
+
+/* Footer Bottom */
+.footer-bottom {
+    padding-top: 24px;
+    border-top: 1px solid #0000001A;
+    display: flex;
+    flex-direction: column;
+    gap: 20px;
+    align-items: center;
+}
+
+.footer-copyright {
+    text-align: center;
+}
+
+.footer-copyright p {
+    font-family: var(--font-primary);
+    font-size: 12px;
+    font-weight: var(--font-regular);
+    color: #00000099;
+    margin: 0;
+}
+
+/* Payment Methods */
+.payment-methods {
+    display: flex;
+    gap: 12px;
+    align-items: center;
+    flex-wrap: wrap;
+    justify-content: center;
+}
+
+.payment-methods img {
+    height: 30px;
+    width: auto;
+    object-fit: contain;
+    filter: grayscale(0%);
+    transition: all 0.3s ease;
+}
+
+.payment-methods img:hover {
+    transform: scale(1.1);
+}
+
+/* ===== Responsive ===== */
+
+/* Tablet - 768px */
+@media (min-width: 768px) {
+
+    .main-navigation {
+        gap: 30px;
+    }
+
+    .nav-brand {
+        font-size: 22px;
+    }
+
+    .navbar-toggle {
+        display: none;
+    }
+
+    .nav-menu {
+        position: static;
+        left: auto;
+        top: auto;
+        width: auto;
+        height: auto;
+        flex-direction: row;
+        gap: 20px;
+        padding: 0;
+        box-shadow: none;
+        overflow: visible;
+        background: transparent;
+    }
+
+    .nav-item {
+        border: none;
+        width: auto;
+        position: relative;
+    }
+
+    .nav-link {
+        padding: 10px 0;
+        font-size: 14px;
+    }
+
+    .nav-link:hover {
+        background: transparent;
+        color: #666666;
+    }
+
+    /* ✅ Dropdown يظهر على Hover بدون JavaScript */
+    .dropdown-menu {
+        position: absolute;
+        top: 100%;
+        left: 0;
+        background: #FFFFFF;
+        box-shadow: 0 4px 12px rgba(0, 0, 0, 0.1);
+        border-radius: 8px;
+        min-width: 200px;
+        padding: 0;
+        max-height: 0;
+        opacity: 0;
+        visibility: hidden;
+        transition: all 0.3s ease;
+    }
+
+    /* ✅ عند الـ Hover على nav-item */
+    .nav-item:hover>.dropdown-menu {
+        max-height: 500px;
+        padding: 10px 0;
+        opacity: 1;
+        visibility: visible;
+        transform: translateY(0);
+    }
+
+    /* ✅ السهم يدور عند الـ Hover */
+    .nav-item:hover>.nav-link i {
+        transform: rotate(180deg);
+    }
+
+    .dropdown-link {
+        padding: 12px 20px;
+    }
+
+    .dropdown-link:hover {
+        padding-left: 24px;
+        background-color: #F5F5F5;
+    }
+
+    .nav-icons {
+        gap: 12px;
+    }
+
+    .icon-btn {
+        font-size: 20px;
+    }
+
+
+    /* Newsletter  */
+
+    .newsletter-section {
+        padding: 50px 0;
+        margin: 80px 0 0;
+    }
+
+    .newsletter-container {
+        padding: 36px 64px;
+        flex-direction: row;
+        justify-content: space-between;
+        gap: 40px;
+    }
+
+    .newsletter-title {
+        font-size: 36px;
+        text-align: left;
+        flex: 1;
+        max-width: 450px;
+    }
+
+    .newsletter-form {
+        max-width: 350px;
+        flex-shrink: 0;
+    }
+
+    .newsletter-input,
+    .btn-subscribe {
+        font-size: 15px;
+        padding: 14px 16px 14px 48px;
+    }
+
+    .btn-subscribe {
+        padding: 14px 16px;
+    }
+
+    /* Footer */
+    .main-footer {
+        padding: 60px 0 40px;
+    }
+
+    .footer-content {
+        grid-template-columns: 1.5fr repeat(4, 1fr);
+        gap: 30px;
+        margin-bottom: 50px;
+    }
+
+    .footer-brand {
+        grid-column: span 1;
+        max-width: 250px;
+    }
+
+    .footer-logo {
+        font-size: 32px;
+    }
+
+    .footer-description {
+        font-size: 14px;
+    }
+
+    .footer-column-title {
+        font-size: 15px;
+    }
+
+    .footer-link {
+        font-size: 15px;
+    }
+
+    .footer-bottom {
+        flex-direction: row;
+        justify-content: space-between;
+    }
+
+    .footer-copyright {
+        text-align: left;
+    }
+
+    .footer-copyright p {
+        font-size: 14px;
+    }
+
+    .payment-methods {
+        justify-content: flex-end;
+    }
+
+    .payment-methods img {
+        height: 32px;
+    }
+}
+
+/* Desktop - 1024px */
+@media (min-width: 1024px) {
+
+    #searchOverlay {
+        display: none !important;
+    }
+
+
+    /* Search Bar يظهر على التابلت */
+
+    #searchIcon {
+        display: none;
+    }
+
+    .search-bar {
+        display: flex;
+        position: relative;
+        flex: 1;
+        max-width: 500px;
+    }
+
+    .search-bar .search-icon {
+        position: absolute;
+        left: 15px;
+        top: 50%;
+        transform: translateY(-50%);
+        color: #666666;
+        font-size: 18px;
+        pointer-events: none;
+    }
+
+    .search-input {
+        width: 100%;
+        padding: 10px 20px 10px 45px;
+        background-color: #F0F0F0;
+        border: none;
+        border-radius: 62px;
+        font-size: 14px;
+        color: #000000;
+        outline: none;
+        transition: all 0.3s ease;
+    }
+
+    .search-input::placeholder {
+        color: #666666;
+        opacity: 0.6;
+    }
+
+    .search-input:focus {
+        background-color: #E8E8E8;
+        box-shadow: 0 0 0 3px rgba(0, 0, 0, 0.05);
+    }
+
+    /* إخفاء Modal Search على التابلت والديسكتوب */
+    #searchOverlay {
+        display: none !important;
+    }
+
+
+
+    .main-header {
+        padding: 24px 0;
+    }
+
+    .nav-brand {
+        font-size: 24px;
+    }
+
+    .nav-menu {
+        gap: 30px;
+    }
+
+    .nav-link {
+        font-size: 16px;
+    }
+
+    .nav-icons {
+        gap: 15px;
+    }
+
+    .icon-btn.search-icon {
+        display: none;
+    }
+
+
+    .newsletter-title {
+        font-size: 40px;
+    }
+
+    .newsletter-input,
+    .btn-subscribe {
+        font-size: 16px;
+    }
+
+    .footer-logo {
+        font-size: 33px;
+    }
+
+    .footer-description {
+        font-size: 14px;
+        max-width: 250px;
+    }
+
+    .footer-column-title {
+        font-size: 16px;
+    }
+
+    .footer-link {
+        font-size: 16px;
+    }
+
+    .social-link {
+        width: 40px;
+        height: 40px;
+        font-size: 18px;
+    }
+
+    .payment-methods img {
+        height: 36px;
+    }
+}
+
+@media (min-width: 1200px) {
+    .wrapper-container {
+        padding-inline: 100px;
+    }
+
+    .top-bar-text {
+        font-size: 13px;
+    }
+
+    /* إظهار Search Bar */
+    .search-bar {
+        display: block;
+    }
+
+    /* إخفاء Search Icon */
+    .search-icon-mobile {
+        display: none;
+    }
+
+    .nav-menu {
+        gap: 40px;
+    }
+
+    .nav-link {
+        font-size: 17px;
+    }
+}
