@@ -32,9 +32,686 @@
 
 <body>
     <div class="wrapper">
+        <!-- Top Bar / Announcement Bar -->
+        <div class="top-bar" id="topBar">
+            <div class="wrapper-container">
+                <div class="Announcement_Bar">
+                    <p class="top-bar-text">
+                        Sign up and get 20% off your first order.
+                        <a href="#" class="top-bar-link">Sign Up Now</a>
+                    </p>
+                    <button class="top-bar-close" onclick="closeTopBar()">
+                        <svg width="12" height="12" viewBox="0 0 14 14" fill="none" xmlns="http://www.w3.org/2000/svg">
+                            <path
+                                d="M12.8532 11.5274C13.0293 11.7035 13.1283 11.9424 13.1283 12.1915C13.1283 12.4405 13.0293 12.6794 12.8532 12.8555C12.6771 13.0317 12.4382 13.1306 12.1891 13.1306C11.9401 13.1306 11.7012 13.0317 11.5251 12.8555L6.56491 7.89381L1.60319 12.854C1.42707 13.0301 1.1882 13.129 0.939126 13.129C0.690054 13.129 0.451184 13.0301 0.275064 12.854C0.0989435 12.6778 3.71146e-09 12.439 0 12.1899C-3.71146e-09 11.9408 0.0989435 11.702 0.275064 11.5258L5.23678 6.56569L0.276626 1.60397C0.100506 1.42785 0.00156253 1.18898 0.00156254 0.939907C0.00156254 0.690836 0.100506 0.451965 0.276626 0.275845C0.452746 0.0997246 0.691617 0.000781121 0.940688 0.000781119C1.18976 0.000781116 1.42863 0.0997246 1.60475 0.275845L6.56491 5.23756L11.5266 0.275063C11.7027 0.0989432 11.9416 -4.14954e-09 12.1907 0C12.4398 4.14954e-09 12.6786 0.0989432 12.8547 0.275063C13.0309 0.451184 13.1298 0.690054 13.1298 0.939126C13.1298 1.1882 13.0309 1.42707 12.8547 1.60319L7.89303 6.56569L12.8532 11.5274Z"
+                                fill="white" />
+                        </svg>
+                    </button>
+                </div>
+            </div>
+        </div>
 
-        
+        <!-- Main Header / Navigation -->
+        <header class="main-header">
+            <div class="wrapper-container">
+                <nav class="main-navigation">
+                    <div class="nav-left d-flex align-items-center gap-3">
+                        <button class="navbar-toggle" id="navbarToggle" aria-label="Toggle navigation">
+                            <span class="bar"></span>
+                            <span class="bar"></span>
+                            <span class="bar"></span>
+                        </button>
+                        <h1 class="nav-brand"><a href="/index.html">SHOP.CO</a></h1>
+                    </div>
+                    <ul class="nav-menu" id="navMenu">
+                        <li class="nav-item has-dropdown">
+                            <a href="/category.html" class="nav-link">
+                                Shop
+                                <i class="fa-solid fa-chevron-down"></i>
+                            </a>
+                            <ul class="dropdown-menu">
+                                <li><a href="#" class="dropdown-link">Men's Clothing</a></li>
+                                <li><a href="#" class="dropdown-link">Women's Clothing</a></li>
+                                <li><a href="#" class="dropdown-link">Kids</a></li>
+                                <li><a href="#" class="dropdown-link">Accessories</a></li>
+                            </ul>
+                        </li>
+                        <li class="nav-item"><a href="#" class="nav-link">On Sale</a></li>
+                        <li class="nav-item"><a href="#" class="nav-link">New Arrivals</a></li>
+                        <li class="nav-item"><a href="#" class="nav-link">Brands</a></li>
+                    </ul>
+                    <div class="search-bar">
+                        <i class="fa-solid fa-magnifying-glass search-icon"></i>
+                        <input type="text" class="search-input" placeholder="Search for products..."
+                            aria-label="Search for products">
+                    </div>
+                    <div class="nav-icons">
+                        <button id="searchIcon" class="icon-btn search-icon" aria-label="Search" data-bs-toggle="modal"
+                            data-bs-target="#searchOverlay">
+                            <i class="fa-solid fa-magnifying-glass"></i>
+                        </button>
+                        <button class="icon-btn" aria-label="Cart">
+                            <a href="cart.html">
+                                <i class="fa-solid fa-cart-shopping"></i>
+                            </a>
+                        </button>
+                        <button class="icon-btn" aria-label="Account">
+                            <i class="fa-regular fa-circle-user"></i>
+                        </button>
+                    </div>
+                </nav>
+            </div>
+        </header>
+
+        <!-- Search Modal Mobile -->
+        <div class="modal fade" id="searchOverlay" tabindex="-1" aria-hidden="true">
+            <div class="modal-dialog modal-fullscreen-sm-down">
+                <div class="modal-content search-modal-content">
+                    <div class="modal-body p-0">
+                        <div class="search-modal-wrapper">
+                            <div class="d-flex align-items-center gap-3 p-3 border-bottom border-1 border-dark">
+                                <i class="fa-solid fa-magnifying-glass search-icon"></i>
+                                <input type="text" class="search-input flex-grow-1" placeholder="Enter keywords..."
+                                    aria-label="Search for products" autofocus>
+                                <button type="button" class="btn-close" data-bs-dismiss="modal"
+                                    aria-label="Close"></button>
+                            </div>
+                        </div>
+                    </div>
+                </div>
+            </div>
+        </div>
+
+        <!-- Main Content -->
+        <main id="main-content">
+            <!-- Breadcrumb -->
+            <div class="wrapper-container">
+                <nav class="breadcrumb-nav" aria-label="breadcrumb">
+                    <ol class="breadcrumb">
+                        <li class="breadcrumb-item"><a href="/index.html">Home</a></li>
+                        <li class="breadcrumb-item active" aria-current="page">Casual</li>
+                    </ol>
+                </nav>
+            </div>
+
+            <!-- Category Section -->
+            <section class="category-section">
+                <div class="wrapper-container">
+                    <div class="category-layout">
+                        <!-- Sidebar Filters -->
+                        <aside class="filters-sidebar" id="filtersSidebar">
+                            <div class="filters-header">
+                                <h2 class="filters-title">Filters</h2>
+                                <button class="filter-close" id="filterClose">
+                                    <i class="fa-solid fa-xmark"></i>
+                                </button>
+                            </div>
+
+                            <!-- Filter by Category -->
+                            <div class="filter-group">
+                                <button class="filter-group-header">
+                                    <span>Category</span>
+                                    <i class="fa-solid fa-chevron-up"></i>
+                                </button>
+                                <div class="filter-group-content active">
+                                    <label class="filter-option">
+                                        <input type="checkbox" name="category" value="tshirts">
+                                        <span>T-shirts</span>
+                                    </label>
+                                    <label class="filter-option">
+                                        <input type="checkbox" name="category" value="shorts">
+                                        <span>Shorts</span>
+                                    </label>
+                                    <label class="filter-option">
+                                        <input type="checkbox" name="category" value="shirts">
+                                        <span>Shirts</span>
+                                    </label>
+                                    <label class="filter-option">
+                                        <input type="checkbox" name="category" value="hoodie">
+                                        <span>Hoodie</span>
+                                    </label>
+                                    <label class="filter-option">
+                                        <input type="checkbox" name="category" value="jeans">
+                                        <span>Jeans</span>
+                                    </label>
+                                </div>
+                            </div>
+
+                            <!-- Filter by Price -->
+                            <div class="filter-group">
+                                <button class="filter-group-header">
+                                    <span>Price</span>
+                                    <i class="fa-solid fa-chevron-up"></i>
+                                </button>
+                                <div class="filter-group-content active">
+                                    <div class="price-slider">
+                                        <input type="range" class="price-range" min="0" max="500" value="200"
+                                            id="priceRange">
+                                        <div class="price-values">
+                                            <span>$50</span>
+                                            <span id="priceValue">$200</span>
+                                        </div>
+                                    </div>
+                                </div>
+                            </div>
+
+                            <!-- Filter by Colors -->
+                            <div class="filter-group">
+                                <button class="filter-group-header">
+                                    <span>Colors</span>
+                                    <i class="fa-solid fa-chevron-up"></i>
+                                </button>
+                                <div class="filter-group-content active">
+                                    <div class="color-options">
+                                        <label class="color-option">
+                                            <input type="checkbox" name="color" value="green">
+                                            <span class="color-circle" style="background-color: #00C12B;"></span>
+                                        </label>
+                                        <label class="color-option">
+                                            <input type="checkbox" name="color" value="red">
+                                            <span class="color-circle" style="background-color: #F50606;"></span>
+                                        </label>
+                                        <label class="color-option">
+                                            <input type="checkbox" name="color" value="yellow">
+                                            <span class="color-circle" style="background-color: #F5DD06;"></span>
+                                        </label>
+                                        <label class="color-option">
+                                            <input type="checkbox" name="color" value="orange">
+                                            <span class="color-circle" style="background-color: #F57906;"></span>
+                                        </label>
+                                        <label class="color-option">
+                                            <input type="checkbox" name="color" value="blue">
+                                            <span class="color-circle" style="background-color: #06CAF5;"></span>
+                                        </label>
+                                        <label class="color-option">
+                                            <input type="checkbox" name="color" value="navy">
+                                            <span class="color-circle" style="background-color: #063AF5;"></span>
+                                        </label>
+                                        <label class="color-option">
+                                            <input type="checkbox" name="color" value="purple">
+                                            <span class="color-circle" style="background-color: #7D06F5;"></span>
+                                        </label>
+                                        <label class="color-option">
+                                            <input type="checkbox" name="color" value="pink">
+                                            <span class="color-circle" style="background-color: #F506A4;"></span>
+                                        </label>
+                                        <label class="color-option">
+                                            <input type="checkbox" name="color" value="white">
+                                            <span class="color-circle"
+                                                style="background-color: #FFFFFF; border: 1px solid #E5E5E5;"></span>
+                                        </label>
+                                        <label class="color-option">
+                                            <input type="checkbox" name="color" value="black">
+                                            <span class="color-circle" style="background-color: #000000;"></span>
+                                        </label>
+                                    </div>
+                                </div>
+                            </div>
+
+                            <!-- Filter by Size -->
+                            <div class="filter-group">
+                                <button class="filter-group-header">
+                                    <span>Size</span>
+                                    <i class="fa-solid fa-chevron-up"></i>
+                                </button>
+                                <div class="filter-group-content active">
+                                    <div class="size-options">
+                                        <label class="size-option">
+                                            <input type="checkbox" name="size" value="xs">
+                                            <span>XX-Small</span>
+                                        </label>
+                                        <label class="size-option">
+                                            <input type="checkbox" name="size" value="xs">
+                                            <span>X-Small</span>
+                                        </label>
+                                        <label class="size-option">
+                                            <input type="checkbox" name="size" value="s">
+                                            <span>Small</span>
+                                        </label>
+                                        <label class="size-option">
+                                            <input type="checkbox" name="size" value="m">
+                                            <span>Medium</span>
+                                        </label>
+                                        <label class="size-option">
+                                            <input type="checkbox" name="size" value="l">
+                                            <span>Large</span>
+                                        </label>
+                                        <label class="size-option">
+                                            <input type="checkbox" name="size" value="xl">
+                                            <span>X-Large</span>
+                                        </label>
+                                        <label class="size-option">
+                                            <input type="checkbox" name="size" value="xxl">
+                                            <span>XX-Large</span>
+                                        </label>
+                                        <label class="size-option">
+                                            <input type="checkbox" name="size" value="3xl">
+                                            <span>3X-Large</span>
+                                        </label>
+                                        <label class="size-option">
+                                            <input type="checkbox" name="size" value="4xl">
+                                            <span>4X-Large</span>
+                                        </label>
+                                    </div>
+                                </div>
+                            </div>
+
+                            <!-- Filter by Dress Style -->
+                            <div class="filter-group">
+                                <button class="filter-group-header">
+                                    <span>Dress Style</span>
+                                    <i class="fa-solid fa-chevron-up"></i>
+                                </button>
+                                <div class="filter-group-content active">
+                                    <label class="filter-option">
+                                        <input type="checkbox" name="style" value="casual">
+                                        <span>Casual</span>
+                                    </label>
+                                    <label class="filter-option">
+                                        <input type="checkbox" name="style" value="formal">
+                                        <span>Formal</span>
+                                    </label>
+                                    <label class="filter-option">
+                                        <input type="checkbox" name="style" value="party">
+                                        <span>Party</span>
+                                    </label>
+                                    <label class="filter-option">
+                                        <input type="checkbox" name="style" value="gym">
+                                        <span>Gym</span>
+                                    </label>
+                                </div>
+                            </div>
+
+                            <button class="btn-apply-filter">Apply Filter</button>
+                        </aside>
+
+                        <!-- Products Content -->
+                        <div class="products-content">
+                            <!-- Products Header -->
+                            <div class="products-header">
+                                <div class="products-title-wrapper">
+                                    <h1 class="products-title">Casual</h1>
+                                    <p class="products-count">Showing 1-10 of 100 Products</p>
+                                </div>
+                                <div class="products-controls">
+                                    <button class="btn-filter-toggle" id="filterToggle">
+                                        <i class="fa-solid fa-sliders"></i>
+                                        Filters
+                                    </button>
+                                    <div class="sort-dropdown">
+                                        <button class="sort-button" id="sortButton">
+                                            <span>Most Popular</span>
+                                            <i class="fa-solid fa-chevron-down"></i>
+                                        </button>
+                                        <div class="sort-menu" id="sortMenu">
+                                            <button class="sort-option active" data-sort="popular">Most Popular</button>
+                                            <button class="sort-option" data-sort="price-low">Price: Low to
+                                                High</button>
+                                            <button class="sort-option" data-sort="price-high">Price: High to
+                                                Low</button>
+                                            <button class="sort-option" data-sort="newest">Newest</button>
+                                        </div>
+                                    </div>
+                                </div>
+                            </div>
+
+                            <!-- Products Grid -->
+                            <div class="products-grid">
+                                <!-- Product Card 1 -->
+                                <div class="product-card">
+                                    <div class="product-image">
+                                        <img src="./assets/images/NEW_ARRIVALS/t-shirt_gray.png"
+                                            alt="Gradient Graphic T-shirt" loading="lazy">
+                                    </div>
+                                    <div class="product-info">
+                                        <h3 class="product-title">Gradient Graphic T-shirt</h3>
+                                        <div class="product-rating">
+                                            <div class="stars">
+                                                <i class="fa-solid fa-star"></i>
+                                                <i class="fa-solid fa-star"></i>
+                                                <i class="fa-solid fa-star"></i>
+                                                <i class="fa-solid fa-star-half-stroke"></i>
+                                                <i class="fa-regular fa-star"></i>
+                                            </div>
+                                            <span class="rating-text">3.5/5</span>
+                                        </div>
+                                        <div class="product-price">
+                                            <span class="price-current">$145</span>
+                                            <span class="price-old">$242</span>
+                                            <span class="discount-badge">-20%</span>
+                                        </div>
+                                    </div>
+                                </div>
+
+                                <!-- Product Card 2 -->
+                                <div class="product-card">
+                                    <div class="product-image">
+                                        <img src="./assets/images/TOP_SELLING/t-shirt.png"
+                                            alt="Polo with Tipping Details" loading="lazy">
+                                    </div>
+                                    <div class="product-info">
+                                        <h3 class="product-title">Polo with Tipping Details</h3>
+                                        <div class="product-rating">
+                                            <div class="stars">
+                                                <i class="fa-solid fa-star"></i>
+                                                <i class="fa-solid fa-star"></i>
+                                                <i class="fa-solid fa-star"></i>
+                                                <i class="fa-solid fa-star"></i>
+                                                <i class="fa-solid fa-star-half-stroke"></i>
+                                            </div>
+                                            <span class="rating-text">4.5/5</span>
+                                        </div>
+                                        <div class="product-price">
+                                            <span class="price-current">$180</span>
+                                        </div>
+                                    </div>
+                                </div>
+
+                                <!-- Product Card 3 -->
+                                <div class="product-card">
+                                    <div class="product-image">
+                                        <img src="./assets/images/NEW_ARRIVALS/jeans.png" alt="Black Striped T-shirt"
+                                            loading="lazy">
+                                    </div>
+                                    <div class="product-info">
+                                        <h3 class="product-title">Black Striped T-shirt</h3>
+                                        <div class="product-rating">
+                                            <div class="stars">
+                                                <i class="fa-solid fa-star"></i>
+                                                <i class="fa-solid fa-star"></i>
+                                                <i class="fa-solid fa-star"></i>
+                                                <i class="fa-solid fa-star"></i>
+                                                <i class="fa-solid fa-star"></i>
+                                            </div>
+                                            <span class="rating-text">5.0/5</span>
+                                        </div>
+                                        <div class="product-price">
+                                            <span class="price-current">$120</span>
+                                            <span class="price-old">$150</span>
+                                            <span class="discount-badge">-30%</span>
+                                        </div>
+                                    </div>
+                                </div>
+
+                                <!-- Product Card 4 -->
+                                <div class="product-card">
+                                    <div class="product-image">
+                                        <img src="./assets/images/NEW_ARRIVALS/sleeve_striped_t-shirt.png"
+                                            alt="Skinny Fit Jeans" loading="lazy">
+                                    </div>
+                                    <div class="product-info">
+                                        <h3 class="product-title">Skinny Fit Jeans</h3>
+                                        <div class="product-rating">
+                                            <div class="stars">
+                                                <i class="fa-solid fa-star"></i>
+                                                <i class="fa-solid fa-star"></i>
+                                                <i class="fa-solid fa-star"></i>
+                                                <i class="fa-solid fa-star-half-stroke"></i>
+                                                <i class="fa-regular fa-star"></i>
+                                            </div>
+                                            <span class="rating-text">3.5/5</span>
+                                        </div>
+                                        <div class="product-price">
+                                            <span class="price-current">$240</span>
+                                            <span class="price-old">$260</span>
+                                            <span class="discount-badge">-20%</span>
+                                        </div>
+                                    </div>
+                                </div>
+
+                                <!-- Product Card 5 -->
+                                <div class="product-card">
+                                    <div class="product-image">
+                                        <img src="./assets/images/NEW_ARRIVALS/shirt.png" alt="Checkered Shirt"
+                                            loading="lazy">
+                                    </div>
+                                    <div class="product-info">
+                                        <h3 class="product-title">Checkered Shirt</h3>
+                                        <div class="product-rating">
+                                            <div class="stars">
+                                                <i class="fa-solid fa-star"></i>
+                                                <i class="fa-solid fa-star"></i>
+                                                <i class="fa-solid fa-star"></i>
+                                                <i class="fa-solid fa-star"></i>
+                                                <i class="fa-solid fa-star-half-stroke"></i>
+                                            </div>
+                                            <span class="rating-text">4.5/5</span>
+                                        </div>
+                                        <div class="product-price">
+                                            <span class="price-current">$180</span>
+                                        </div>
+                                    </div>
+                                </div>
+
+                                <!-- Product Card 6 -->
+                                <div class="product-card">
+                                    <div class="product-image">
+                                        <img src="./assets/images/TOP_SELLING/vertical_striped_shirt.png"
+                                            alt="Sleeve Striped T-shirt" loading="lazy">
+                                    </div>
+                                    <div class="product-info">
+                                        <h3 class="product-title">Sleeve Striped T-shirt</h3>
+                                        <div class="product-rating">
+                                            <div class="stars">
+                                                <i class="fa-solid fa-star"></i>
+                                                <i class="fa-solid fa-star"></i>
+                                                <i class="fa-solid fa-star"></i>
+                                                <i class="fa-solid fa-star"></i>
+                                                <i class="fa-solid fa-star-half-stroke"></i>
+                                            </div>
+                                            <span class="rating-text">4.5/5</span>
+                                        </div>
+                                        <div class="product-price">
+                                            <span class="price-current">$130</span>
+                                            <span class="price-old">$160</span>
+                                            <span class="discount-badge">-30%</span>
+                                        </div>
+                                    </div>
+                                </div>
+
+                                <!-- Product Card 7 -->
+                                <div class="product-card">
+                                    <div class="product-image">
+                                        <img src="./assets/images/TOP_SELLING/short.png" alt="Vertical Striped Shirt"
+                                            loading="lazy">
+                                    </div>
+                                    <div class="product-info">
+                                        <h3 class="product-title">Vertical Striped Shirt</h3>
+                                        <div class="product-rating">
+                                            <div class="stars">
+                                                <i class="fa-solid fa-star"></i>
+                                                <i class="fa-solid fa-star"></i>
+                                                <i class="fa-solid fa-star"></i>
+                                                <i class="fa-solid fa-star"></i>
+                                                <i class="fa-solid fa-star"></i>
+                                            </div>
+                                            <span class="rating-text">5.0/5</span>
+                                        </div>
+                                        <div class="product-price">
+                                            <span class="price-current">$212</span>
+                                            <span class="price-old">$232</span>
+                                            <span class="discount-badge">-20%</span>
+                                        </div>
+                                    </div>
+                                </div>
+
+                                <!-- Product Card 8 -->
+                                <div class="product-card">
+                                    <div class="product-image">
+                                        <img src="./assets/images/TOP_SELLING/jeans.png" alt="Courage Graphic T-shirt"
+                                            loading="lazy">
+                                    </div>
+                                    <div class="product-info">
+                                        <h3 class="product-title">Courage Graphic T-shirt</h3>
+                                        <div class="product-rating">
+                                            <div class="stars">
+                                                <i class="fa-solid fa-star"></i>
+                                                <i class="fa-solid fa-star"></i>
+                                                <i class="fa-solid fa-star"></i>
+                                                <i class="fa-solid fa-star"></i>
+                                                <i class="fa-regular fa-star"></i>
+                                            </div>
+                                            <span class="rating-text">4.0/5</span>
+                                        </div>
+                                        <div class="product-price">
+                                            <span class="price-current">$145</span>
+                                        </div>
+                                    </div>
+                                </div>
+
+                                <!-- Product Card 9 -->
+                                <div class="product-card">
+                                    <div class="product-image">
+                                        <img src="./assets/images/NEW_ARRIVALS/t-shirt_gray.png"
+                                            alt="Loose Fit Bermuda Shorts" loading="lazy">
+                                    </div>
+                                    <div class="product-info">
+                                        <h3 class="product-title">Loose Fit Bermuda Shorts</h3>
+                                        <div class="product-rating">
+                                            <div class="stars">
+                                                <i class="fa-solid fa-star"></i>
+                                                <i class="fa-solid fa-star"></i>
+                                                <i class="fa-solid fa-star"></i>
+                                                <i class="fa-regular fa-star"></i>
+                                                <i class="fa-regular fa-star"></i>
+                                            </div>
+                                            <span class="rating-text">3.0/5</span>
+                                        </div>
+                                        <div class="product-price">
+                                            <span class="price-current">$80</span>
+                                        </div>
+                                    </div>
+                                </div>
+                            </div>
+
+                            <!-- Pagination -->
+                            <div class="pagination">
+                                <button class="pagination-btn prev-btn" disabled>
+                                    <i class="fa-solid fa-arrow-left"></i>
+                                    Previous
+                                </button>
+                                <div class="pagination-numbers">
+                                    <button class="pagination-number active">1</button>
+                                    <button class="pagination-number">2</button>
+                                    <button class="pagination-number">3</button>
+                                    <span class="pagination-dots">...</span>
+                                    <button class="pagination-number">8</button>
+                                    <button class="pagination-number">9</button>
+                                    <button class="pagination-number">10</button>
+                                </div>
+                                <button class="pagination-btn next-btn">
+                                    Next
+                                    <i class="fa-solid fa-arrow-right"></i>
+                                </button>
+                            </div>
+                        </div>
+                    </div>
+                </div>
+            </section>
+        </main>
+
+        <!-- Newsletter Section -->
+        <section class="newsletter-section">
+            <div class="wrapper-container">
+                <div class="newsletter-container">
+                    <h2 class="newsletter-title">
+                        STAY UPTO DATE ABOUT<br>
+                        OUR LATEST OFFERS
+                    </h2>
+                    <div class="newsletter-form">
+                        <div class="input-wrapper">
+                            <i class="fa-regular fa-envelope input-icon"></i>
+                            <input type="email" class="newsletter-input" placeholder="Enter your email address"
+                                aria-label="Email address">
+                        </div>
+                        <button class="btn-subscribe">Subscribe to Newsletter</button>
+                    </div>
+                </div>
+            </div>
+        </section>
+
+        <!-- Footer -->
+        <footer class="main-footer">
+            <div class="wrapper-container">
+                <div class="footer-content">
+                    <div class="footer-column footer-brand">
+                        <h2 class="footer-logo">SHOP.CO</h2>
+                        <p class="footer-description">
+                            We have clothes that suits your style and which you're proud to wear. From women to men.
+                        </p>
+                        <div class="social-links">
+                            <a href="#" class="social-link" aria-label="Twitter">
+                                <i class="fa-brands fa-twitter"></i>
+                            </a>
+                            <a href="#" class="social-link" aria-label="Facebook">
+                                <i class="fa-brands fa-facebook-f"></i>
+                            </a>
+                            <a href="#" class="social-link" aria-label="Instagram">
+                                <i class="fa-brands fa-instagram"></i>
+                            </a>
+                            <a href="#" class="social-link" aria-label="GitHub">
+                                <i class="fa-brands fa-github"></i>
+                            </a>
+                        </div>
+                    </div>
+                    <div class="footer-column">
+                        <h3 class="footer-column-title">COMPANY</h3>
+                        <ul class="footer-links">
+                            <li><a href="#" class="footer-link">About</a></li>
+                            <li><a href="#" class="footer-link">Features</a></li>
+                            <li><a href="#" class="footer-link">Works</a></li>
+                            <li><a href="#" class="footer-link">Career</a></li>
+                        </ul>
+                    </div>
+                    <div class="footer-column">
+                        <h3 class="footer-column-title">HELP</h3>
+                        <ul class="footer-links">
+                            <li><a href="#" class="footer-link">Customer Support</a></li>
+                            <li><a href="#" class="footer-link">Delivery Details</a></li>
+                            <li><a href="#" class="footer-link">Terms & Conditions</a></li>
+                            <li><a href="#" class="footer-link">Privacy Policy</a></li>
+                        </ul>
+                    </div>
+                    <div class="footer-column">
+                        <h3 class="footer-column-title">FAQ</h3>
+                        <ul class="footer-links">
+                            <li><a href="#" class="footer-link">Account</a></li>
+                            <li><a href="#" class="footer-link">Manage Deliveries</a></li>
+                            <li><a href="#" class="footer-link">Orders</a></li>
+                            <li><a href="#" class="footer-link">Payments</a></li>
+                        </ul>
+                    </div>
+                    <div class="footer-column">
+                        <h3 class="footer-column-title">RESOURCES</h3>
+                        <ul class="footer-links">
+                            <li><a href="#" class="footer-link">Free eBooks</a></li>
+                            <li><a href="#" class="footer-link">Development Tutorial</a></li>
+                            <li><a href="#" class="footer-link">How to - Blog</a></li>
+                            <li><a href="#" class="footer-link">Youtube Playlist</a></li>
+                        </ul>
+                    </div>
+                </div>
+                <div class="footer-bottom">
+                    <div class="footer-copyright">
+                        <p>Shop.co © 2000-2023, All Rights Reserved</p>
+                    </div>
+                    <div class="payment-methods">
+                        <img src="./assets/images/payments/visa.png" alt="Visa" loading="lazy">
+                        <img src="./assets/images/payments/mastercard.png" alt="Mastercard" loading="lazy">
+                        <img src="./assets/images/payments/paypal.png" alt="PayPal" loading="lazy">
+                        <img src="./assets/images/payments/apple-pay.png" alt="Apple Pay" loading="lazy">
+                        <img src="./assets/images/payments/google-pay.png" alt="Google Pay" loading="lazy">
+                    </div>
+                </div>
+            </div>
+        </footer>
     </div>
+
+    <!-- File Js Bootstrap -->
+    <script src="/js/bootstrap.bundle.min.js"></script>
+    <!-- File Main Javascript -->
+    <script src="/js/index.js"></script>
+    <script src="/js/category.js"></script>
 </body>
 
 </html>

@@ -361,7 +361,7 @@ a {
     display: none;
 }
 
-/* Search Modal للموبايل */
+/* Search Modal للموبايل والتابلت */
 
 #searchOverlay .modal-dialog {
     position: fixed;
@@ -371,6 +371,7 @@ a {
     width: 100%;
     margin: 0;
     transform: none;
+    max-width: 100%;
 }
 
 .search-modal-content {
@@ -378,12 +379,12 @@ a {
     background: #FFFFFF;
     box-shadow: 0 8px 16px rgba(0, 0, 0, 0.1);
     border: none;
-
 }
 
 /* Animation للظهور من فوق */
 #searchOverlay.modal.fade .modal-dialog {
     transform: translateY(-100%);
+    transition: transform 0.3s ease-out;
 }
 
 #searchOverlay.modal.show .modal-dialog {
@@ -394,7 +395,6 @@ a {
 /* إخفاء الـ backdrop */
 #searchOverlay~.modal-backdrop {
     display: none;
-
 }
 
 /* Search Input Styling للموبايل */
@@ -787,6 +787,41 @@ a {
         font-size: 20px;
     }
 
+    /* Keep Search Modal Animation Same as Mobile */
+    #searchOverlay .modal-dialog {
+        position: fixed;
+        top: 0;
+        left: 0;
+        right: 0;
+        width: 100%;
+
+        margin: 0;
+        max-width: 100%;
+        transform: none;
+    }
+
+    #searchOverlay.modal.fade .modal-dialog {
+        transform: translateY(-100%);
+        transition: transform 0.3s ease-out;
+    }
+
+
+    #searchOverlay.modal.show .modal-dialog {
+        transition: transform 0.3s ease-out;
+        -webkit-transition: transform 0.3s ease-out;
+        -moz-transition: transform 0.3s ease-out;
+        -ms-transition: transform 0.3s ease-out;
+        -o-transition: transform 0.3s ease-out;
+        transform: translateY(0);
+        -webkit-transform: translateY(0);
+        -moz-transform: translateY(0);
+        -ms-transform: translateY(0);
+        -o-transform: translateY(0);
+    }
+
+    .search-modal-content {
+        border-radius: 0 0 20px 20px;
+    }
 
     /* Newsletter  */
 
@@ -881,17 +916,17 @@ a {
 /* Desktop - 1024px */
 @media (min-width: 1024px) {
 
+    /* إخفاء Modal Search على الديسكتوب فقط */
     #searchOverlay {
         display: none !important;
     }
 
-
-    /* Search Bar يظهر على التابلت */
-
+    /* إخفاء أيقونة البحث */
     #searchIcon {
         display: none;
     }
 
+    /* إظهار Search Bar على الديسكتوب */
     .search-bar {
         display: flex;
         position: relative;
@@ -929,11 +964,6 @@ a {
     .search-input:focus {
         background-color: #E8E8E8;
         box-shadow: 0 0 0 3px rgba(0, 0, 0, 0.05);
-    }
-
-    /* إخفاء Modal Search على التابلت والديسكتوب */
-    #searchOverlay {
-        display: none !important;
     }
 
 
